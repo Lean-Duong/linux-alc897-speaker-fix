@@ -1,0 +1,7 @@
+# Realtek ALC897 (any subsystem ID; 0 = wildcard, subsystem check skipped)
+[codec]
+0x10ec0897 0 0
+
+[pincfg]
+0x1a 0x01014010
+0x14 0x0181303f
